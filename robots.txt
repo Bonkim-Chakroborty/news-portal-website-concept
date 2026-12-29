@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bonkim-chakroborty.github.io/news-portal-website-concept/sitemap.xml
